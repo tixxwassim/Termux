@@ -99,5 +99,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: LastStop-apk
-          path: LastStop/build/LastStop.apk
+          path: build/LastStop.apk
           if-no-files-found: error
