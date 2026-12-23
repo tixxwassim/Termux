@@ -92,8 +92,8 @@ jobs:
       - name: Export Android APK
         run: |
           mkdir -p "$PROJECT_DIR/build"
-          godot --headless --path "$PROJECT_DIR" --export-debug "$EXPORT_PRESET" "$PROJECT_DIR/build/$APK_NAME"
-          ls -lh "$PROJECT_DIR/build/$APK_NAME"
+          godot --headless --path "$PROJECT_DIR" --export-debug "$EXPORT_PRESET" "build/$APK_NAME"
+          ls -lh "build/$APK_NAME"
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
